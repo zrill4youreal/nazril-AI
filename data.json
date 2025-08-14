@@ -1,0 +1,9 @@
+{
+  "site": "ZRILL4YOU AI Chat",
+  "description": "Simple client-side AI chat demo. Replace with your own server-side proxy for production.",
+  "examples": [
+    "Buat ide caption Instagram untuk jualan baju",
+    "Jelaskan cara kerja fotosintesis dengan bahasa sederhana",
+    "Bantu saya debug error 'Unexpected token' di JavaScript"
+  ]
+}

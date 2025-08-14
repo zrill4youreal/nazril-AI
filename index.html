@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Chat — ZRILL4YOU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" role="application">
+    <header>
+      <h1>ZRILL4YOU — AI Chat</h1>
+      <div class="controls">
+        <button id="clearBtn" class="btn" title="Clear chat">Clear</button>
+      </div>
+    </header>
+
+    <div class="main">
+      <div class="left">
+        <div class="chat" id="chat" aria-live="polite"></div>
+
+        <div class="composer">
+          <textarea id="prompt" placeholder="Tulis pesan... (mis. tanya tentang ide, coding, atau minta ringkasan)" rows="2"></textarea>
+          <button id="sendBtn" class="btn">Kirim</button>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="field">
+          <label for="apiKey">OpenAI API Key</label>
+          <input id="apiKey" type="text" placeholder="Masukkan API key (sk-...)" />
+          <small>API key disimpan hanya di browser (localStorage).</small>
+        </div>
+
+        <div class="field">
+          <label for="model">Model</label>
+          <select id="model">
+            <option value="gpt-4o-mini">gpt-4o-mini</option>
+            <option value="gpt-4o">gpt-4o</option>
+            <option value="gpt-4">gpt-4</option>
+            <option value="gpt-3.5-turbo">gpt-3.5-turbo</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="system">System prompt (opsional)</label>
+          <input id="system" type="text" placeholder="Contoh: You are a helpful assistant that speaks Indonesian." />
+        </div>
+
+        <div class="field">
+          <label>Tips</label>
+          <small>Untuk deploy ke GitHub Pages, buat repo baru dan upload file ini sebagai <code>index.html</code>.</small>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <span class="hint">Perhatian: pastikan API key Anda aman. Aplikasi ini memanggil API langsung dari browser — beberapa environment memerlukan proxy untuk menghindari CORS.</span>
+      <span>ZRILL4YOU</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
